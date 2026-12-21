@@ -1,0 +1,23 @@
+# Love biteee
+
+> Love biteee is an Indian-food diet and nutrition plan service. People answer a few questions about their body, goal, daily food budget and food choices, see their calorie and protein targets free, then pay once per plan. The plan is built from home-style Indian foods and emailed as a PDF. Plans for a health condition, an allergy or another health risk are reviewed by a doctor before they are sent. Other plans are prepared and safety-checked automatically and sent within minutes.
+
+## Plan and price (one payment, no renewal)
+- One plan: Rs 911, a 7-day menu built around how you eat, with calorie and protein targets
+- Changes: free for 7 days after you get it. After that, each change or new plan is Rs 99
+
+## Key facts
+- Calorie and protein targets are calculated in code from age, sex, height, weight, activity and goal, not guessed
+- Foods are Indian and matched to the diet type the person chooses; foods a person is allergic to are removed
+- Plans are general guidance, not medical advice. Adults only (18 to 90)
+- No sales calls, no auto-renewal
+
+## Pages
+- [Home](https://lovebiteee.com/): what the service is and how it works
+- [Plans and prices](https://lovebiteee.com/plans)
+- [Programs](https://lovebiteee.com/programs): weight loss, muscle gain, eat better, PCOS or PCOD, thyroid, diabetes
+- [How it works](https://lovebiteee.com/how-it-works)
+- [Why us](https://lovebiteee.com/why-us)
+- [Refund policy](https://lovebiteee.com/refund)
+- [Privacy policy](https://lovebiteee.com/privacy)
+- [Terms](https://lovebiteee.com/terms)

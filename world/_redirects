@@ -1,0 +1,6 @@
+/blog /programs.html 301
+/blog/* /programs.html 301
+/faq /plans.html 301
+/faq.html /plans.html 301
+/resources /programs.html 301
+/resources.html /programs.html 301

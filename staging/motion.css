@@ -1,0 +1,11 @@
+/* Site-wide motion layer. Remove: delete the motion.css/motion.js tags from the pages. */
+#mo-bar{position:fixed;left:0;top:0;height:3px;width:100%;z-index:9999;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#C23B63,#F4C95D);pointer-events:none}
+[data-h]{transform:translateY(.45em);opacity:0;filter:blur(6px);transition:transform .9s cubic-bezier(.2,.7,.2,1),opacity .7s,filter .7s}
+[data-h].in{transform:none;opacity:1;filter:none}
+[data-par]{will-change:transform}
+[data-tilt]{transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s;transform-style:preserve-3d}
+[data-mag]{transition:transform .2s}
+.mo-tint{background-image:radial-gradient(60% 40% at var(--mx,70%) var(--my,10%),rgba(244,201,93,.10),transparent 70%);background-repeat:no-repeat}
+@keyframes mo-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.pill,.badge,.chip,.tag{animation:mo-float 5s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){#mo-bar{display:none}[data-h]{transform:none;opacity:1;filter:none;transition:none}[data-par],[data-tilt],[data-mag]{transform:none!important}.pill,.badge,.chip,.tag{animation:none}}

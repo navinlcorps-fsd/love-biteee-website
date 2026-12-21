@@ -1,0 +1,62 @@
+/* PHONE build */
+html{scroll-padding-top:60px}
+body.m{padding-bottom:calc(64px + env(safe-area-inset-bottom));background:#120a0d;font-size:17px;line-height:1.6;-webkit-tap-highlight-color:transparent}
+body.lock{overflow:hidden}
+.dbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:calc(8px + env(safe-area-inset-top)) 12px 8px;background:linear-gradient(180deg,rgba(14,7,9,.8),rgba(14,7,9,0));transition:background .25s}
+.dbar.sd{background:rgba(14,7,9,.95);box-shadow:0 4px 18px rgba(0,0,0,.4)}
+.m .lg img{height:38px}.m .lg{padding:3px 8px;border-radius:12px}
+.dbar .cta{padding:10px 16px;font-size:14px;animation:pulse 2.4s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.dbar .cta{animation:none}}
+.mv{position:relative;height:60svh;overflow:hidden;background:#2a1a12}
+.mv video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.3) contrast(1.1) brightness(1.1)}
+.mv::after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#120a0d 0,rgba(18,10,13,.5) 42%,transparent 78%)}
+main>.hero:first-child{min-height:0;display:block;margin-top:-30svh;position:relative;z-index:3;padding:0 20px 28px}
+.hero>div{max-width:none}
+h1{font-size:clamp(34px,10.5vw,48px);line-height:1.06}h2{font-size:clamp(26px,7.4vw,34px)}
+.lead{font-size:17px;margin-bottom:0}
+.eb{font-size:12px;letter-spacing:.18em}
+.sec{padding:34px 20px;border-top:1px solid rgba(255,255,255,.08)}.sec.b::before{display:none}
+.sec>.in{max-width:none}
+.steps li{grid-template-columns:48px 1fr;padding:20px 0}.steps li::before{font-size:38px}.steps b{font-size:20px}
+.cols{grid-template-columns:1fr}.col{border-left:0;border-top:1px solid rgba(255,255,255,.2);padding:24px 0}.col:first-child{border-top:0}.col .pr{font-size:52px}
+.two,.stats,.nums{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}
+.day .dr,.mealrow{grid-template-columns:1fr}
+.faq summary{font-size:18px;padding:16px 36px 16px 0}
+.plist a{padding:20px 0}.plist b{font-size:24px}
+.fm input[type=text],.fm input[type=email],.fm input[type=password],.fm input[type=tel],.fm input[type=number],.fm textarea,.fm select{font-size:16px}
+.fm .row3{grid-template-columns:1fr 1fr}
+.opts span{padding:12px 16px}
+.btn,.cta{min-height:46px}
+footer{padding:30px 20px 24px}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:rgba(18,10,13,.97);border-top:1px solid rgba(255,255,255,.14);padding-bottom:env(safe-area-inset-bottom)}
+.tabs a,.tabs button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 0;color:#d8c5b0;background:none;border:0;font:600 11px 'Zalando Sans',sans-serif;text-decoration:none;cursor:pointer}
+.tabs svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.tabs [aria-current]{color:#F4C95D}
+.sheet{position:fixed;inset:0;z-index:60}.sheet .scrim{position:absolute;inset:0;background:rgba(0,0,0,.65)}
+.sheet .mm{display:block;position:absolute;left:0;right:0;bottom:0}
+.sheet .mm>div{position:relative;top:auto;right:auto;min-width:0;border:0;border-radius:22px 22px 0 0;background:#1b0f13;padding:18px 18px calc(22px + env(safe-area-inset-bottom));max-height:80svh;overflow:auto}
+.sheet .mm a{padding:14px 6px;border-bottom:1px solid rgba(255,255,255,.08);border-radius:0}
+.sheet .x{position:absolute;right:10px;top:6px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}
+.sheet .lang{display:block!important;margin:14px 0 6px;width:100%;max-width:none;padding:12px}
+.sheet .vt{display:flex;gap:10px;align-items:center;padding:14px 6px;color:#fff;font-size:16px}.sheet .vt input{width:22px;height:22px;accent-color:#F4C95D}
+.sheet .dsk{color:#d8c5b0;font-size:14px}
+/* home */
+.home main{padding:0}
+html:has(.home){scroll-snap-type:y proximity}
+.sc{position:relative;min-height:100svh;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.sc .mv{position:absolute;inset:0;height:auto}
+.sc .mv::after{background:linear-gradient(0deg,rgba(18,10,13,.96) 0,rgba(18,10,13,.6) 38%,rgba(18,10,13,.05) 70%)}
+.sc .tx{position:relative;z-index:2;padding:0 20px calc(76px + env(safe-area-inset-bottom))}
+.sc h1,.sc h2{font-size:clamp(34px,10.5vw,46px);margin-bottom:12px}.sc .lead{font-size:17px}
+.nu{margin:16px 0 0;font-size:13px;color:#F6E9D8;line-height:1.7}.nu span{display:block;color:#FFD76A;letter-spacing:.1em;text-transform:uppercase;font-size:12px}.nu b{font:600 20px 'Besley',serif;color:#fff}
+.hl{list-style:none;padding:0;margin:16px 0 0}.hl li{padding:12px 0;border-top:1px solid rgba(255,255,255,.2);color:#F6E9D8}.hl b{color:#fff;display:block;font:600 20px 'Besley',serif}
+.pl{margin:14px 0 6px}.pl a{display:grid;grid-template-columns:1fr auto;gap:0 14px;padding:16px 0;border-top:1px solid rgba(255,255,255,.22);text-decoration:none;color:#fff}.pl a:last-child{border-bottom:1px solid rgba(255,255,255,.22)}.pl b{font:600 22px 'Besley',serif}.pl i{grid-row:1/3;grid-column:2;font:600 30px 'Zalando Sans';font-style:normal;color:#F4C95D;align-self:center}.pl span{color:#F6E9D8;font-size:14px}
+.tl.s{font-size:17px}
+/* reviews */
+.rs .stick{height:calc(100svh - 56px);grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:64px 16px 70px;gap:4px}
+.rs .top h1{font-size:30px}.rs .top .eb{margin-bottom:4px}.pair{height:44svh}
+.cap b{font-size:20px}.cap p{font-size:14px}.slide{bottom:0;height:48px}.slide p{font-size:13px}
+.rev2{padding:50px 20px}
+.m .dbar .cta,body.m .dbar .cta{display:none}
+.tabs a.tabcta{flex:1.7;flex-direction:row;align-self:center;margin:-20px 4px 0;min-height:50px;padding:0 12px;background:linear-gradient(135deg,#C23B63,#8B1538);color:#fff;border-radius:99px;font:700 15px 'Zalando Sans',sans-serif;box-shadow:0 8px 24px rgba(194,59,99,.55);animation:pulse 2.4s ease-in-out infinite;text-align:center;justify-content:center;white-space:nowrap}
+@media(prefers-reduced-motion:reduce){.tabs a.tabcta{animation:none}}

@@ -1,0 +1,29 @@
+/* Page scroll story: pinned stage, scenes follow scroll */
+.ps{position:relative;height:calc(var(--n,3)*90vh + 100vh);background:#1B0E12;margin:0}
+.ps-stage{position:sticky;top:0;height:100vh;overflow:hidden;color:#fff}
+.ps-sc{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+.ps-sc.on{opacity:1;pointer-events:auto}
+.ps-bg{position:absolute;inset:-6%;background-size:cover;background-position:center;transform:translate3d(0,calc((var(--lp,0) - .5)*-4%),0) scale(calc(1.06 + var(--lp,0)*.12));will-change:transform}
+.ps-sc::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(27,14,18,.86) 0,rgba(27,14,18,.4) 52%,rgba(27,14,18,.05)),linear-gradient(0deg,rgba(27,14,18,.55),transparent 38%)}
+.ps-copy{position:absolute;z-index:2;left:max(20px,calc((100% - 1180px)/2));top:50%;transform:translateY(-50%);max-width:min(560px,86vw);text-align:left}
+.ps-n{font:600 14px 'Zalando Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#F4C95D;opacity:0;transform:translateX(-24px);transition:.7s .05s}
+.ps-copy h2{font:600 clamp(38px,6vw,84px)/1.02 'Besley',serif;color:#fff;margin:12px 0;opacity:0;transform:translateY(34px);transition:opacity .8s .15s,transform .8s .15s}
+.ps-copy h2::after{display:none}
+.ps-copy p{font-size:clamp(17px,1.6vw,22px);color:#F3E4D0;margin:0;max-width:30ch;opacity:0;transform:translateY(24px);transition:opacity .8s .3s,transform .8s .3s}
+.ps-copy a{display:inline-block;margin-top:18px;color:#F4C95D;font-weight:600;text-decoration:none;border-bottom:2px solid #F4C95D;padding-bottom:2px;opacity:0;transition:opacity .8s .45s}
+.ps-sc.on .ps-n,.ps-sc.on .ps-copy h2,.ps-sc.on .ps-copy p,.ps-sc.on .ps-copy a,.ps-sc.on .ps-price{opacity:1;transform:none}
+.ps-price{position:absolute;z-index:2;right:max(24px,calc((100% - 1180px)/2));top:50%;transform:translateY(-50%) scale(.9);opacity:0;transition:.8s .4s;font:600 clamp(64px,11vw,160px)/1 'Besley',serif;color:#F4C95D;text-shadow:0 10px 50px rgba(0,0,0,.45);text-align:right}
+.ps-price small{display:block;font:600 16px 'Zalando Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-top:8px}
+.ps-sc.on .ps-price{transform:translateY(-50%) scale(1)}
+.ps-bar{position:absolute;z-index:3;left:0;top:0;height:4px;background:linear-gradient(90deg,#6FA83A,#F4C95D,#C23B63);width:calc(var(--sp,0)*100%)}
+.ps-dots{position:absolute;z-index:3;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.ps-dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);transition:.3s}.ps-dots i.on{background:#F4C95D;transform:scale(1.5)}
+@media(max-width:760px){
+.ps{height:calc(var(--n,3)*80vh + 100vh)}
+.ps-sc::after{background:linear-gradient(0deg,rgba(27,14,18,.92) 0,rgba(27,14,18,.55) 55%,rgba(27,14,18,.12))}
+.ps-copy{top:auto;bottom:110px;transform:none;left:20px;right:20px}
+.ps-copy h2{font-size:clamp(34px,10.5vw,52px)}
+.ps-price{top:96px;right:20px;transform:scale(.9);font-size:72px}.ps-sc.on .ps-price{transform:none}
+.ps-dots{right:8px}
+}
+@media(prefers-reduced-motion:reduce){.ps-n,.ps-copy h2,.ps-copy p,.ps-copy a,.ps-price{opacity:1;transform:none;transition:none}.ps-bg{transform:none}}

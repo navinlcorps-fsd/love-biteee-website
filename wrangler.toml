@@ -1,0 +1,4 @@
+name = "love-biteee"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "./public"
+# Secrets go in .dev.vars locally and in Cloudflare Pages > Settings > Variables (encrypted) when deployed.

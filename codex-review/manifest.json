@@ -1,0 +1,158 @@
+[
+  {
+    "file": "fresh/404.html",
+    "status": "modified",
+    "before_sha256": "e20bb9b258a5c362a2a0179490165b6360a2b6f0e4cf13a4283bb5a533cb7e92",
+    "after_sha256": "9c4b232d4c8fb9a1b696f8d0f5e7c475462c4a5ca9088eb1a44db605df0edbc7"
+  },
+  {
+    "file": "fresh/app.js",
+    "status": "modified",
+    "before_sha256": "0e071e0465643fd7d16d0c1d4bc6fd2e6b3c15c1641047889d6410914b56b0e4",
+    "after_sha256": "9cabb023024d36e8cff23e6503cb0aec4496ace615d2a9aa2486aec26d38265c"
+  },
+  {
+    "file": "fresh/create-plan.html",
+    "status": "modified",
+    "before_sha256": "8334fd056095e7b4d1685238cb5594f94e8b2bed79333c654d789868cff0e20a",
+    "after_sha256": "f3bf77883fc4e36a27edaa2435f4f25666a62101a8d5fe6b49ef4872224ce3da"
+  },
+  {
+    "file": "fresh/data-request.html",
+    "status": "modified",
+    "before_sha256": "614ef0f5d4a3e6525959752a216153801cbdc3a3cd45aa4c4a8f0651a28ffcb9",
+    "after_sha256": "344c3f19e1a04fb763948426fd0e448bb7483b43ab062cc2cfbad8c002ddf654"
+  },
+  {
+    "file": "fresh/engine.js",
+    "status": "modified",
+    "before_sha256": "af6ed495705516b54c86480576f69a4c13b2a7b25b4c7411ca0a1f2dc6afbf51",
+    "after_sha256": "b4f54f5c74a5af260574bcd125906bfb5397ed043b21a12a1a21fbe2fdad56b7"
+  },
+  {
+    "file": "fresh/home.js",
+    "status": "modified",
+    "before_sha256": "2c07e37950ee8ee2aea064678f3d6101256ecdc5055f04c0ddd61d3887c63404",
+    "after_sha256": "32dd9940403ee5ded15991836a90b4dc6b0ab071b8084dcd88c9df23a189688e"
+  },
+  {
+    "file": "fresh/how-it-works.html",
+    "status": "modified",
+    "before_sha256": "67fa5d8d540bee23815b4e90963b9ec9331a3d4b813425ffb70eab8ebeb9c0fa",
+    "after_sha256": "5c0b5b216667dd9041075e6c018f024ca84a554555801739af72cd512889e51d"
+  },
+  {
+    "file": "fresh/index.html",
+    "status": "modified",
+    "before_sha256": "8aa1656a4f85f16eb38381a8e32bc6015d56bbf44c92f6625dc9f839934366a5",
+    "after_sha256": "994d4b957f41506466cc7dee56033b672b9d674603970ec1c52c09db04173b40"
+  },
+  {
+    "file": "fresh/navigation.js",
+    "status": "added",
+    "before_sha256": null,
+    "after_sha256": "cc32396702c777eefb83401365aeb333fb7b12923000fa75066c11c8b15ec844"
+  },
+  {
+    "file": "fresh/plans.html",
+    "status": "modified",
+    "before_sha256": "7889bced59c431f4cd3a5b02a46ff0be24816a04b29f8c5772284eb6bd316cfb",
+    "after_sha256": "582083b66f99c289fd3e49beb06259cc199d707a594b28198dc1ed9c62139b36"
+  },
+  {
+    "file": "fresh/premium-inner.css",
+    "status": "modified",
+    "before_sha256": "930efea1d166cf1d0c22092f34852b732a02b49d76c7ccacc7cbcf34c05fe7a0",
+    "after_sha256": "c07458c662ed7c15a8936b56c6cb7521b8966616d4e8c094698de3d43fee0f9f"
+  },
+  {
+    "file": "fresh/premium.css",
+    "status": "modified",
+    "before_sha256": "b50f88390347ae39967d47ac8d0ef59bb79a449be0979fa4977f59cb6b6aaf98",
+    "after_sha256": "3a93c15d434930ef24c751b1e3aab59a89cdd6cb29c0790170537195cf066d01"
+  },
+  {
+    "file": "fresh/privacy.html",
+    "status": "modified",
+    "before_sha256": "9f6bbc1f858a5c072c6f650dda3b14a2f87b400cd9e17f2363287f7c0abc5bc9",
+    "after_sha256": "fedfe5219feea82b314188cb0c723dffe13ee15c608d5843357447701bed13e4"
+  },
+  {
+    "file": "fresh/programs/diabetes.html",
+    "status": "modified",
+    "before_sha256": "1f1f98490be4fe1b450e379966dc9a8d608fcab79629d71bc58aca273c12dc63",
+    "after_sha256": "cd24334c37ee1a37595c8aaa215c49063365d49fa0fce57ae21135c5a7f94484"
+  },
+  {
+    "file": "fresh/programs/eat-better.html",
+    "status": "modified",
+    "before_sha256": "f0a7e56221218cb8a8e751ca5724132edc27363188f8718d6413d82f293ed1fe",
+    "after_sha256": "d33403779f5fa134f2903f667ce4f7b19c1d817a8e4977454350ea5663f26d67"
+  },
+  {
+    "file": "fresh/programs/muscle-gain.html",
+    "status": "modified",
+    "before_sha256": "e73ada8078073041d67b03ff528b299ee95c1cdc6420911632dbef604f69df0e",
+    "after_sha256": "6ba694bdf6f7fa403cb157daf4c331023a8490f8d2fe88dc9a29c97a1b7810ed"
+  },
+  {
+    "file": "fresh/programs/pcos.html",
+    "status": "modified",
+    "before_sha256": "0705ce3f4eea521be7b6033b368f5521f14df67e11c0482d120cdf3b66c82632",
+    "after_sha256": "ddc95906904d53d17f626f02d82cf6fe3e3da00613b29275c6e9b48db6fc35c8"
+  },
+  {
+    "file": "fresh/programs/thyroid.html",
+    "status": "modified",
+    "before_sha256": "68276f7df804dfc8ca0b2e004e952d822117d18eb50440ed7d668da7e1e237a2",
+    "after_sha256": "b10003af1d8001ee2d89d2538f6c6011c6a3ef7ff8eef2907a6c10afb9f76a0d"
+  },
+  {
+    "file": "fresh/programs/weight-loss.html",
+    "status": "modified",
+    "before_sha256": "a21aa65b8fd54857652fdcbfa52b45d49ebe39b9ff4acf8169627b11d1de94b7",
+    "after_sha256": "841ac0c4b69ff24e61378d4dcdcf22cb84d4d7982e77a66268c21e5d97c765ca"
+  },
+  {
+    "file": "fresh/programs.html",
+    "status": "modified",
+    "before_sha256": "98180ec92b91b6979c7aa9294b1408e4c538c336e344c03831d87aaac54a1bf2",
+    "after_sha256": "ded08ec44e7c545c8e214d99c0083813a2a41db6eaa26ba632f9d07a33dca04c"
+  },
+  {
+    "file": "fresh/refund.html",
+    "status": "modified",
+    "before_sha256": "aa8f2aa533e5216fd99104253eac5686069b32f1976fd5d4175438acf287ab8b",
+    "after_sha256": "01f486bbcbf5b51f65fb0d7954e0d8164f4dec08e94c9ea6ff18cacf1aa73372"
+  },
+  {
+    "file": "fresh/review.html",
+    "status": "modified",
+    "before_sha256": "a8b2064f814b6e5ee8e426efe0789f90f2f6cf3b8543ab6c5df32758f97acd0d",
+    "after_sha256": "2232208a32845d9986d78cbe19ad9eecb218d2f8b85f7a4a8ffc1ed4f793c79a"
+  },
+  {
+    "file": "fresh/terms.html",
+    "status": "modified",
+    "before_sha256": "653e431e4042040a31acd451326105c6040a282cb7478b28200ebc08fd08d0fb",
+    "after_sha256": "c118c242f4d5a0e7dc1bfa0ba787f5945376dd076550823401201507939e6b15"
+  },
+  {
+    "file": "fresh/why-us.html",
+    "status": "modified",
+    "before_sha256": "c61e13781623768f53b83131ef0db3788f1457e9a22262479006a2e701b161d5",
+    "after_sha256": "71f4edf08f99c114a8c21d8fc89ddc02cf7a7505ddea952a8726e0453bcd351a"
+  },
+  {
+    "file": "fresh/wizard-plus.js",
+    "status": "modified",
+    "before_sha256": "37a14ccac4dbc23b1a33f73f877a3973cfcf9c5866085a06036a2ce254c4f940",
+    "after_sha256": "5132158575000caf26589a4495bfe8d88823872da5e64a645245ffce187759de"
+  },
+  {
+    "file": "public/engine.js",
+    "status": "modified",
+    "before_sha256": "af6ed495705516b54c86480576f69a4c13b2a7b25b4c7411ca0a1f2dc6afbf51",
+    "after_sha256": "b4f54f5c74a5af260574bcd125906bfb5397ed043b21a12a1a21fbe2fdad56b7"
+  }
+]

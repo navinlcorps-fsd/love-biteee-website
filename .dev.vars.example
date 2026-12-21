@@ -1,0 +1,28 @@
+# Copy this file to .dev.vars for local work, and add the same names as encrypted secrets in Cloudflare Pages.
+# Never commit .dev.vars.
+
+# --- Supabase (Project settings > API) ---
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+SUPABASE_SERVICE_ROLE_KEY=
+
+# --- AI (Groq) ---
+GROQ_API_KEY=
+GROQ_MODEL=openai/gpt-oss-120b
+
+# --- Email (Resend) ---
+RESEND_API_KEY=
+MAIL_FROM=Love biteee <plans@yourdomain.com>
+DIETITIAN_EMAIL=
+
+# --- Payments (Razorpay, use test keys first) ---
+RAZORPAY_KEY_ID=
+RAZORPAY_KEY_SECRET=
+RAZORPAY_WEBHOOK_SECRET=
+
+# --- Bot protection (Cloudflare Turnstile) ---
+TURNSTILE_SITE_KEY=
+TURNSTILE_SECRET=
+
+# --- Site ---
+SITE_URL=http://localhost:8788

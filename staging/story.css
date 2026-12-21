@@ -1,0 +1,47 @@
+/* Scroll story: one pinned stage, six scenes driven by scroll */
+.sx{position:relative;height:640vh;background:#1B0E12}
+.sx-stage{position:sticky;top:0;height:100vh;overflow:hidden;color:#fff}
+.sx-scene{position:absolute;inset:0;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.sx-scene.on{opacity:1;pointer-events:auto}
+.sx-bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.sx-bg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(calc(1.04 + var(--lp,0)*.1));transition:transform .2s linear}
+.sx-scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(27,14,18,.82) 0,rgba(27,14,18,.35) 55%,rgba(27,14,18,.1)),linear-gradient(0deg,rgba(27,14,18,.6),transparent 40%)}
+.sx-copy{position:absolute;z-index:2;left:max(20px,calc((100% - 1180px)/2));top:50%;transform:translateY(-50%);max-width:min(560px,86vw)}
+.sx-n{font:600 15px 'Zalando Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#F4C95D}
+.sx-copy h2{font:600 clamp(40px,6.4vw,92px)/1.02 'Besley',serif;color:#fff;margin:14px 0 14px;opacity:0;transform:translateY(34px);transition:opacity .8s .15s,transform .8s .15s}
+.sx-copy h2::after{display:none}
+.sx-copy p{font-size:clamp(17px,1.6vw,22px);color:#F3E4D0;margin:0;max-width:30ch;opacity:0;transform:translateY(24px);transition:opacity .8s .3s,transform .8s .3s}
+.sx-scene.on .sx-copy h2,.sx-scene.on .sx-copy p,.sx-scene.on .sx-fx{opacity:1;transform:none}
+.sx-fx{position:absolute;z-index:2;right:max(20px,calc((100% - 1180px)/2));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px;align-items:flex-end;opacity:0;transition:opacity .8s .45s}
+.sx-chip{background:rgba(255,255,255,.16);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:12px 22px;font-weight:600;font-size:clamp(15px,1.4vw,19px);transform:translateX(40px);opacity:0;transition:transform .6s,opacity .6s}
+.sx-scene.on .sx-chip{transform:none;opacity:1}.sx-scene.on .sx-chip:nth-child(2){transition-delay:.15s}.sx-scene.on .sx-chip:nth-child(3){transition-delay:.3s}.sx-scene.on .sx-chip:nth-child(4){transition-delay:.45s}
+.sx-chip b{color:#F4C95D;font:600 1.7em 'Besley',serif;margin-right:8px}
+.sx-chip.ok::before{content:"\2713";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#6FA83A;color:#fff;margin-right:10px;font-size:14px}
+.sx-clock{font:600 clamp(54px,9vw,130px)/1 'Besley',serif;color:#F4C95D;text-shadow:0 8px 40px rgba(0,0,0,.4)}
+.sx-clock small{display:block;font:600 16px 'Zalando Sans',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-top:6px;text-align:right}
+.sx-bar{position:absolute;z-index:3;left:0;top:0;height:4px;background:linear-gradient(90deg,#6FA83A,#F4C95D,#C23B63);width:calc(var(--sp,0)*100%)}
+.sx-dots{position:absolute;z-index:3;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px}
+.sx-dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.4);transition:.3s}.sx-dots i.on{background:#F4C95D;transform:scale(1.5)}
+.sx-hint{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#F3E4D0;opacity:.85;transition:opacity .4s}
+.sx-hint::after{content:"";display:block;width:2px;height:26px;margin:8px auto 0;background:#F4C95D;animation:sxh 1.6s ease-in-out infinite}
+@keyframes sxh{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.sx.moved .sx-hint{opacity:0}
+.sx-cta{margin-top:26px;opacity:0;transform:translateY(20px);transition:.8s .5s}.sx-scene.on .sx-cta{opacity:1;transform:none}
+@media(max-width:760px){
+.sx{height:560vh}
+.sx-scene::after{background:linear-gradient(0deg,rgba(27,14,18,.9) 0,rgba(27,14,18,.55) 55%,rgba(27,14,18,.15))}
+.sx-copy{top:auto;bottom:150px;transform:none;left:20px;right:20px}
+.sx-copy h2{font-size:clamp(34px,10.5vw,52px)}
+.sx-fx{top:90px;right:16px;transform:none;gap:8px}.sx-chip{padding:9px 16px;font-size:14px}
+.sx-clock{font-size:64px}
+.sx-dots{right:8px}
+}
+@media(prefers-reduced-motion:reduce){.sx-copy h2,.sx-copy p,.sx-fx,.sx-chip,.sx-cta{opacity:1;transform:none;transition:none}.sx-bg video{transform:none}}
+.sx-dots i{cursor:pointer;position:relative}.sx-dots i::after{content:"";position:absolute;inset:-9px}.sx-dots i:focus-visible{outline:2px solid #F4C95D;outline-offset:3px}
+.sx-ctl{position:absolute;z-index:4;right:max(20px,calc((100% - 1180px)/2));bottom:24px;display:flex;gap:8px;align-items:center}
+.sx-ctl button{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.55);background:rgba(27,14,18,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font:400 26px/1 'Zalando Sans',sans-serif;cursor:pointer;display:grid;place-items:center;padding:0;transition:background .2s,transform .2s}
+.sx-ctl button:hover{background:rgba(194,59,99,.85);transform:scale(1.06)}.sx-ctl button:focus-visible{outline:2px solid #F4C95D;outline-offset:3px}
+.sx-ctl [data-a=pause] i{width:12px;height:14px;border-left:4px solid #fff;border-right:4px solid #fff;box-sizing:border-box}
+.sx-ctl.is-paused [data-a=pause] i{width:0;height:0;border:0;border-left:13px solid #fff;border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:3px}
+@media(max-width:760px){.sx-ctl{right:16px;bottom:22px}.sx-ctl button{width:40px;height:40px}.sx-hint{display:none}}
+.sx-ex{display:block;margin-top:10px;max-width:260px;font:400 13px/1.4 "Zalando Sans",sans-serif;color:rgba(255,255,255,.85);text-align:right}

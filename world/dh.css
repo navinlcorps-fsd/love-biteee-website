@@ -1,0 +1,50 @@
+/* Chrome for the scroll-story home on phone (m) and tablet (t) */
+body.dh .sheet[hidden]{display:none}
+body.dh{background:#120a0d}
+.dbar{position:fixed;z-index:40;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(180deg,rgba(14,7,9,.8),rgba(14,7,9,0))}
+.dbar .lg{display:block;background:#fff;border-radius:12px;padding:3px 8px;line-height:0;box-shadow:0 6px 22px rgba(0,0,0,.3)}.dbar .lg img{height:38px;width:auto;display:block}
+.dbar .cta{display:inline-block;background:linear-gradient(135deg,#C23B63,#8B1538);color:#fff;padding:10px 16px;border-radius:99px;font:700 14px 'Zalando Sans',sans-serif;text-decoration:none;box-shadow:0 10px 30px rgba(194,59,99,.45);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 10px 30px rgba(194,59,99,.45),0 0 0 0 rgba(244,201,93,.55);transform:scale(1)}50%{box-shadow:0 10px 30px rgba(194,59,99,.45),0 0 0 12px rgba(244,201,93,0);transform:scale(1.05)}}
+@media(prefers-reduced-motion:reduce){.dbar .cta{animation:none}}
+.tabs a,.tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;color:#d8c5b0;background:none;border:0;font:600 11px 'Zalando Sans',sans-serif;text-decoration:none;cursor:pointer}
+.tabs svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}.tabs [aria-current]{color:#F4C95D}
+.sheet{position:fixed;inset:0;z-index:60;font-family:'Zalando Sans',sans-serif}.sheet .scrim{position:absolute;inset:0;background:rgba(0,0,0,.65)}
+.sheet .mm{display:block;position:absolute}.sheet .mm>div{position:relative;background:#1b0f13;overflow:auto}
+.sheet .mm a{display:block;padding:14px 6px;color:#fff;text-decoration:none;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
+.sheet .x{position:absolute;right:6px;top:4px;width:44px;height:44px;border:0;background:none;color:#fff;font-size:30px;cursor:pointer}
+.sheet .lang{display:block;width:100%;margin:14px 0 6px;padding:12px;background:rgba(18,10,13,.6);color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:99px;font:inherit}.sheet .lang option{color:#000}
+.sheet .vt{display:flex;gap:10px;align-items:center;padding:14px 6px;color:#fff}.sheet .vt input{width:22px;height:22px;accent-color:#F4C95D}.sheet .dsk{display:block;color:#d8c5b0;font-size:14px;padding:8px 6px;border:0}
+body.lock{overflow:hidden}
+/* phone */
+body.dh.m .dbar{top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top)) 12px 8px}
+body.dh.m .tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;background:rgba(18,10,13,.97);border-top:1px solid rgba(255,255,255,.14);padding-bottom:env(safe-area-inset-bottom)}
+body.dh.m .tabs a,body.dh.m .tabs button{flex:1;gap:2px;min-height:56px;padding:6px 0}body.dh.m .tabs svg{width:24px;height:24px}
+body.dh.m .bar{bottom:calc(56px + env(safe-area-inset-bottom))}
+body.dh.m .st{bottom:calc(82px + env(safe-area-inset-bottom))}
+body.dh.m .dots{display:none}
+body.dh.m .sheet .mm{left:0;right:0;bottom:0}body.dh.m .sheet .mm>div{border-radius:22px 22px 0 0;padding:18px 18px calc(22px + env(safe-area-inset-bottom));max-height:80svh}
+/* tablet */
+body.dh.t{padding-left:96px}
+body.dh.t .dbar{top:0;left:96px;right:0;padding:12px 28px}
+body.dh.t .tabs{position:fixed;left:0;top:0;bottom:0;width:96px;z-index:40;display:flex;flex-direction:column;justify-content:center;gap:4px;background:rgba(18,10,13,.97);border-right:1px solid rgba(255,255,255,.12)}
+body.dh.t .tabs a,body.dh.t .tabs button{gap:5px;padding:16px 4px;min-height:64px;font-size:12px}body.dh.t .tabs svg{width:28px;height:28px}
+body.dh.t .tabs [aria-current]{box-shadow:inset 3px 0 0 #F4C95D}
+body.dh.t .st{left:calc(96px + 5vw)}
+body.dh.t .sheet .mm{left:96px;bottom:20px;width:300px}body.dh.t .sheet .mm>div{border-radius:18px;padding:14px;max-height:84vh}
+body.dh.m .dbar .cta{display:none}
+body.dh .tabs a.tabcta{flex:1.7;flex-direction:row;align-self:center;margin:-20px 4px 0;min-height:50px;padding:0 12px;background:linear-gradient(135deg,#C23B63,#8B1538);color:#fff;border-radius:99px;font:700 15px 'Zalando Sans',sans-serif;box-shadow:0 8px 24px rgba(194,59,99,.55);animation:pulse 2.4s ease-in-out infinite;justify-content:center;white-space:nowrap}
+/* collapsible tablet rail */
+body.dh.t{padding-left:var(--rail,96px)}
+body.dh.t .dbar{left:var(--rail,96px)}
+body.dh.t .tabs{width:var(--rail,96px);transition:width .25s}
+body.dh.t #stage,body.dh.t .bar,body.dh.t #load{left:var(--rail,96px)}
+body.dh.t .st{left:calc(var(--rail,96px) + 5vw)}
+body.dh.t .sheet .mm{left:var(--rail,96px)}
+body.dh.t .tabs .rcb{margin-bottom:10px}
+@media(max-width:700px){body.dh.t .nut{left:calc(var(--rail,96px) + 14px);right:14px}body.dh.t .st{left:calc(var(--rail,96px) + 16px);right:16px}}
+.rcb{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;color:#d8c5b0;background:none;border:0;font:600 11px 'Zalando Sans',sans-serif;cursor:pointer;min-height:48px}
+.rcb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+body.rc{--rail:60px}body.rc .tabs span{display:none}body.rc .rcb svg{transform:rotate(180deg)}
+body.dh.t .tabs{overflow:hidden}
+body.dh.m .st a.b{display:none}
+body.dh.m .st a.btn{display:none}

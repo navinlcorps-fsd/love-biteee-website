@@ -1,0 +1,36 @@
+name: Nightly data backup
+
+# Exports every table, every sign-in account and every uploaded file into ONE encrypted file
+# (next-app/scripts/backup-data.mjs) and keeps it as a build artifact for 90 days.
+# Needs three repository secrets: SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, BACKUP_PASSPHRASE.
+# Keep this repository PRIVATE. If a run fails, GitHub emails the repository owner.
+
+on:
+  schedule:
+    - cron: '30 20 * * *'   # 20:30 UTC = 02:00 India time, after Supabase's own midnight backup
+  workflow_dispatch: {}      # lets you press "Run workflow" by hand
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Export everything
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: node next-app/scripts/backup-data.mjs --out backups
+      - uses: actions/upload-artifact@v4
+        with:
+          name: love-biteee-backup-${{ github.run_id }}
+          path: backups/*.bak
+          retention-days: 90
+          if-no-files-found: error

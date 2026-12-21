@@ -1,0 +1,18 @@
+/* "The plate builds itself": scroll-lit thali. Rewind = delete the #plate section and the plate.css/plate.js tags in index.html. */
+.pl{position:relative;height:520vh;background:#1B0E12;color:#fff}
+.pl-pin{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;gap:40px;max-width:1180px;margin:0 auto;padding:78px 20px 24px}
+.pl-copy{position:relative;z-index:2;text-align:left}
+.pl-k{margin:0 0 14px;font:600 13px 'Zalando Sans',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#F4C95D}
+.pl h2{margin:0 0 14px;font:600 clamp(34px,4.6vw,64px)/1.05 'Besley',serif;color:#fff;text-align:left}
+.pl h2::after{display:none}.pl h2 em{font-style:italic;color:#F4C95D}
+.pl-chip{min-height:84px}
+.pl-chip b{display:block;font:600 clamp(22px,2.4vw,32px)/1.15 'Besley',serif;color:#fff;transition:opacity .35s,transform .35s}
+.pl-chip span{display:block;margin-top:6px;font:400 17px/1.45 'Zalando Sans',sans-serif;color:#F3E4D0;transition:opacity .35s,transform .35s}
+.pl-chip.sw b,.pl-chip.sw span{opacity:0;transform:translateY(8px)}
+.pl-dots{display:flex;gap:8px;margin:18px 0 22px}.pl-dots i{width:34px;height:4px;border-radius:3px;background:rgba(255,255,255,.25);transition:background .3s}.pl-dots i.on{background:#F4C95D}
+.pl-cta{opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s;pointer-events:none}.pl-cta.show{opacity:1;transform:none;pointer-events:auto}
+.pl-box{position:relative;width:100%;aspect-ratio:780/560;border-radius:26px;overflow:hidden;background:#000 url(media/hero-plate.webp) no-repeat;background-size:205.1% auto;background-position:95.1% 60.1%;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.pl-box::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x,50%) var(--y,50%),rgba(27,14,18,0) 0,rgba(27,14,18,0) calc(var(--r,60%) - 6%),rgba(27,14,18,.94) calc(var(--r,60%) + 12%));transition:none}
+.pl-ring{position:absolute;left:var(--x);top:var(--y);width:calc(var(--r)*2);aspect-ratio:1;transform:translate(-50%,-50%);border:2px solid rgba(244,201,93,.85);border-radius:50%;pointer-events:none;box-shadow:0 0 40px rgba(244,201,93,.35);opacity:var(--ro,1)}
+.pl.noanim{height:auto}.pl.noanim .pl-pin{position:static;height:auto;padding-top:60px;padding-bottom:60px}.pl.noanim .pl-box::after,.pl.noanim .pl-ring{display:none}.pl.noanim .pl-cta{opacity:1;transform:none;pointer-events:auto}
+@media(max-width:820px){.pl{height:480vh}.pl-pin{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:18px;padding:84px 16px 16px}.pl h2{font-size:clamp(28px,8vw,38px);margin-bottom:6px}.pl-k{margin-bottom:8px}.pl-chip{min-height:70px}.pl-chip span{font-size:15px}.pl-dots{margin:10px 0 12px}.pl-box{border-radius:20px}.pl-copy{display:grid}.pl-copy .pl-cta{justify-self:start}}

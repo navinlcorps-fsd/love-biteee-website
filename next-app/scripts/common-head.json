@@ -1,0 +1,13 @@
+[
+ "meta|charset=utf-8",
+ "meta|content=width=device-width,initial-scale=1&name=viewport",
+ "meta|content=#FDF6EB&name=theme-color",
+ "link|href=/favicon.ico?v=2&rel=icon&sizes=48x48",
+ "link|href=/icon-32.png?v=2&rel=icon&sizes=32x32&type=image/png",
+ "link|href=/icon-180.png?v=2&rel=apple-touch-icon",
+ "link|as=font&crossorigin=&href=/fonts/zalando-sans-400.woff2&rel=preload&type=font/woff2",
+ "link|as=font&crossorigin=&href=/fonts/lobster.woff2&rel=preload&type=font/woff2",
+ "link|href=/fonts.css&rel=stylesheet",
+ "link|href=/home.css?v=44&rel=stylesheet",
+ "link|href=/inner.css?v=4&rel=stylesheet"
+]

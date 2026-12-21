@@ -1,0 +1,25 @@
+# Love biteee
+
+> Love biteee is an Indian-food diet and nutrition plan service. People answer a few questions about their body, goal, daily food budget and food choices, see their calorie and protein targets free, then pay once per plan. The plan is built from home-style Indian foods and emailed as a PDF. Plans for health conditions and allergies are reviewed by a dietitian before they are sent.
+
+## Plans and prices (one payment each, no renewal)
+- Starter: Rs 199, 1-day plan with calorie and protein targets
+- Personal: Rs 399, 7-day plan with food swaps and a daily cost estimate
+- Plus: Rs 699, 14-day plan reviewed by a dietitian. Required for diabetes, thyroid conditions, PCOS or PCOD, heart or kidney conditions, pregnancy or breastfeeding, and any food allergy
+
+## Key facts
+- Calorie and protein targets are calculated in code from age, sex, height, weight, activity and goal, not guessed
+- Foods are Indian and matched to the diet type the person chooses
+- Plans are general guidance, not medical advice. Adults only (18 to 90)
+- No sales calls, no auto-renewal. Languages: English, Tamil, Hindi, Telugu, Kannada and Malayalam (some pages in English only)
+
+## Pages
+- [Home](https://love-biteee.pages.dev/): what the service is and how it works
+- [Plans and prices](https://love-biteee.pages.dev/plans): the three plans and who each is for
+- [Programs](https://love-biteee.pages.dev/programs): weight loss, muscle gain, eat better, PCOS or PCOD, thyroid, diabetes
+- [How it works](https://love-biteee.pages.dev/how-it-works): the four steps
+- [Why us](https://love-biteee.pages.dev/why-us): how plans are built and checked
+- [Reviews](https://love-biteee.pages.dev/reviews): customer stories and ratings
+- [Refund policy](https://love-biteee.pages.dev/refund)
+- [Privacy policy](https://love-biteee.pages.dev/privacy)
+- [Terms](https://love-biteee.pages.dev/terms)
